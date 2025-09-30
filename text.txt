@@ -5,3 +5,7 @@ text123423
 123
 321
 test
+
+doc
+txt
+pdf
